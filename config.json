@@ -3,9 +3,9 @@
   "minVersionCode": 1,
   "maintenanceMode": false,
   "maintenanceMessage": "Техработы by solvec..",
-  "announcement": "Utility TG by solvec — connected",
+  "announcement": "Utility TG by solvec — В сети",
   "bannedInstallIds": [],
   "disabledFeatures": [],
-  "news": "Вышла новая версия!",
+  "news": "",
   "newsUrl": "https://github.com/egrikchrnik/apphelper/releases/latest"
 }
