@@ -1,7 +1,7 @@
 {
   "author": "by solvec",
   "minVersionCode": 1,
-  "maintenanceMode": false,
+  "maintenanceMode": true,
   "maintenanceMessage": "Техработы by solvec..",
   "announcement": "Utility TG by solvec — connected",
   "bannedInstallIds": [],
