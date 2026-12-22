@@ -1,7 +1,7 @@
 {
   "author": "by solvec",
   "minVersionCode": 9,
-  "maintenanceMode": false,
+  "maintenanceMode": true,
   "maintenanceMessage": "Техработы by solvec..",
   "announcement": "В сети",
   "bannedInstallIds": [],
