@@ -4,7 +4,7 @@
   "maintenanceMode": false,
   "maintenanceMessage": "Техработы by solvec..",
   "announcement": "В сети",
-  "bannedInstallIds": [2f543373ca974449],
+  "bannedInstallIds": [],
   "disabledFeatures": [],
   "news": "",
   "newsUrl": "https://github.com/egrikchrnik/apphelper/releases/latest"
